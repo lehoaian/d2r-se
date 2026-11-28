@@ -30,7 +30,7 @@ Hướng dẫn chi tiết có hình: **[se.lehoaian.com/help](https://se.lehoaia
 
 ## Mua Pro
 
-**35.000đ**, mua một lần.
+**49.000đ**, mua một lần.
 
 1. Mở màn **License** trong app.
 2. Quét mã QR bằng điện thoại, chuyển khoản trên trang vừa mở.
